@@ -1,0 +1,20 @@
+{
+  "name": "basecampprojectmanagementplatform",
+  "version": "1.0.0",
+  "description": "a project managament application ",
+  "keywords": [
+    "udemy",
+    "course",
+    "API"
+  ],
+  "license": "ISC",
+  "author": "sunny kumar",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --watch index.js"
+  },
+  "devDependencies": {
+    "prettier": "3.9.4"
+  }
+}
